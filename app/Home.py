@@ -11,8 +11,7 @@ from app import APP_VERSION, inputs as ip, jobs, labels as lb, ui
 ui.setup("Cathodic protection of buried pipelines in Saudi soils")
 st.markdown(
     "**ME 575 Advanced Corrosion Engineering · Term project, KFUPM, Semester 261**  \n"
-    "**Effect of Soil Conditions and Coating Degradation on Cathodic Protection of Buried Steel Pipelines**  \n"
-    "Adeoye Idris Mohammed (202613160) · Instructor: Dr. Ihsan-ul-Haq Toor")
+    "**Effect of Soil Conditions and Coating Degradation on Cathodic Protection of Buried Steel Pipelines**")
 st.write("A physics-based model of a buried, coated steel pipeline under cathodic protection (CP). From the pipe, the coating, "
          "the soil along the route and the CP system, it calculates the potential at every point of the line, and shows where the line is "
          "under-protected, adequately protected or over-protected, now and as the coating ages.")

@@ -1,6 +1,6 @@
 # Guide: getting each presentation result from the app
 
-For the ME 575 presentation *Effect of Soil Conditions and Coating Degradation on Cathodic Protection of Buried Steel Pipelines* (Adeoye Idris Mohammed). Each section names the slide, the app page, what to set, and the number to expect. The numbers are those on the slides, from the model runs recorded in the project.
+For the ME 575 presentation *Effect of Soil Conditions and Coating Degradation on Cathodic Protection of Buried Steel Pipelines*. Each section names the slide, the app page, what to set, and the number to expect. The numbers are those on the slides, from the model runs recorded in the project.
 
 Times are on a laptop. On the hosted version the long runs can take several times longer.
 
