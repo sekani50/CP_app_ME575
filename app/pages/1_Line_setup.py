@@ -7,7 +7,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-from app import inputs as ip, labels as lb, ui
+from app import inputs as ip, labels as lb, state, ui
 from cpsim import coating as co
 from cpsim.soil import ARCHIE_M
 
@@ -44,7 +44,11 @@ except (ip.InputError, ValueError) as e:
 line_row, seg_rows, station_rows = ip.to_tables(lc)
 ln = lc.line
 tag = f"_{version}"
-st.caption("Each change that passes the input check is saved on this computer, so the line is still here after a reload.")
+if state.enabled():
+    st.caption("Each change that passes the input check is saved on this computer, so the line is still here after a reload.")
+else:
+    st.caption("Each change that passes the input check is kept for this browser session and used by the other pages. "
+               "A reload starts again from the example route, so download the input sheet (below) to keep your line.")
 
 # ---- form ------------------------------------------------------------------------------------------------------------
 st.subheader("Pipe")
