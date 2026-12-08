@@ -1,0 +1,7 @@
+# Illustrative 56-inch route, 20 km per side, mixed soils.
+kind,start_km,name,texture,porosity,saturation,rho_measured,tds,extract_ec,water_wt,bulk_density,T_C,depth,flow_m_day,eh_mV,pH,Ca,Mg,Na,K,Cl,SO4,HCO3,srb,coating,joint,age_y,band,L_km,D_m,wall_mm,drain_km,I_set_A,horizon_y
+line,,,,,,,,,,,30.0,,,,,,,,,,,,,FBE,visco_elastic,20.0,central,20.0,1.422,14.3,0.0,,30.0
+segment,0.0,corridor sand,sand,0.38,0.3,,,,,,30.0,1.5,0.0,,,10,5,30,1,30,12,3,,,,,,,,,,,
+segment,8.0,dry dune,sand,0.35,0.05,,,,,,30.0,1.5,0.0,,,10,5,30,1,30,12,3,,,,,,,,,,,
+segment,12.0,wet wadi,sand,0.35,0.85,,,,,,30.0,1.5,5.0,,,10,5,30,1,30,12,3,,,,,,,,,,,
+segment,16.0,sabkha,sand,0.35,0.9,,,,,,30.0,1.5,0.0,,,140,66,1570,33,1720,83,0.59,,,,,,,,,,,

@@ -1,0 +1,8 @@
+# ME 575 test pipe: 7.5 km mixed route (sand, dune, loam, wadi, sabkha), dry season. The baseline of the report.
+kind,start_km,name,texture,porosity,saturation,rho_measured,tds,extract_ec,water_wt,bulk_density,T_C,depth,flow_m_day,eh_mV,pH,Ca,Mg,Na,K,Cl,SO4,HCO3,srb,coating,joint,age_y,band,L_km,D_m,wall_mm,drain_km,I_set_A,horizon_y
+line,,,,,,,,,,,30.0,,,,,,,,,,,,,FBE,visco_elastic,0.0,central,7.5,0.273,6.35,0.0,,30.0
+segment,0.0,corridor sand pad,sand,0.38,0.3,,,,,,30.0,1.5,0.0,,,10,5,30,1,30,12,3,,,,,,,,,,,
+segment,1.5,dune,sand,0.35,,,10.0,0.1,0.01,1.6,35,1.5,0.0,,,,,,,,,,,,,,,,,,,,
+segment,3.0,Al-Ahsa loam,loam,0.4,0.5,,,,,,30.0,1.5,0.0,,,8,4,25,,28,8,3,,,,,,,,,,,
+segment,4.5,wadi (dry),loam,0.4,0.2,,,,,,30.0,1.5,0.0,,,6.666666666666667,3.3333333333333335,35,,30.0,12,3,,,,,,,,,,,
+segment,5.5,sabkha pad,sand,0.35,0.9,,,,,,30.0,1.5,0.0,,,140,66,1570,33,1720,83,0.59,,,,,,,,,,,

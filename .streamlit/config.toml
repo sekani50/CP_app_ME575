@@ -1,0 +1,11 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+fileWatcherType = "none"
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+primaryColor = "#0F6B4B"

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+results/app_runs/
+results/app_state/line_in_use.json
+.DS_Store
